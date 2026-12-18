@@ -31,7 +31,7 @@ repositories {
 }
 
 dependencies {
-    val aocktVersion = "0.4.0"
+    val aocktVersion = "0.4.1"
     val kotestVersion = "6.0.7"
 
     implementation("io.github.jadarma.aockt:aockt-core:$aocktVersion")
